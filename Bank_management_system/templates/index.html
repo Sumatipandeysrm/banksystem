@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bank System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Bank Management System</h1>
+
+    <h3>Check Balance</h3>
+    <form action="/balance" method="post">
+        Name: <input type="text" name="name">
+        <input type="submit" value="Check">
+    </form>
+
+    <h3>Deposit</h3>
+    <form action="/deposit" method="post">
+        Name: <input type="text" name="name">
+        Amount: <input type="number" name="amount">
+        <input type="submit" value="Deposit">
+    </form>
+
+    <h3>Withdraw</h3>
+    <form action="/withdraw" method="post">
+        Name: <input type="text" name="name">
+        Amount: <input type="number" name="amount">
+        <input type="submit" value="Withdraw">
+    </form>
+</body>
+</html>
